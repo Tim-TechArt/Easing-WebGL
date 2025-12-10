@@ -72,7 +72,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
@@ -189,7 +189,6 @@ pre {
   padding: 2rem;
   background: #141416;
   backdrop-filter: blur(10px);
-  text-align: center;
   border-radius: 1rem;
   border: 1px solid rgba(255, 255, 255, 0.03);
 }
